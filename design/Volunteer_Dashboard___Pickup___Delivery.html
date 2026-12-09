@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer Dashboard — SecondServe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9f6cc5d7e247b926===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'success': '#155E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#012D1D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4332',
+        'light-on-primary-container': '#C1ECD4',
+        'light-secondary': '#3F665C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BEE8DC',
+        'light-on-secondary-container': '#0D372F',
+        'light-tertiary': '#401B1B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5A302F',
+        'light-on-tertiary-container': '#FFDAD8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DDE4DE',
+        'light-on-surface-variant': '#414844',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C8C2',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#C1ECD4',
+        'dark-secondary': '#A6CFC3',
+        'dark-on-secondary': '#0D372F',
+        'dark-secondary-container': '#274E45',
+        'dark-on-secondary-container': '#BEE8DC',
+        'dark-tertiary': '#F5B7B4',
+        'dark-on-tertiary': '#4C2524',
+        'dark-tertiary-container': '#5A302F',
+        'dark-on-tertiary-container': '#FFDAD8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#3F6653',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;family=PT+Mono:wght@400&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Volunteer Sidebar Navigation -->
+    <aside class="w-full lg:w-64 shrink-0 bg-light-surface border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between min-h-screen">
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_bike</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-headline-sm text-light-on-surface leading-none">SecondServe</span>
+            <span class="font-label text-label-sm text-light-secondary">Volunteer Dispatch</span>
+          </div>
+        </div>
+
+        <nav aria-label="Volunteer Navigation" class="flex flex-col gap-gutter-xs">
+          <a href="#overview" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="#assignments" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">assignment</span>
+              <span>Available Assignments</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-[20px] h-5 px-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">2</span>
+          </a>
+          <a href="#my-pickups" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory</span>
+            <span>My Pickups</span>
+          </a>
+          <a href="#active-deliveries" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+            <span>Active Deliveries</span>
+          </a>
+          <a href="#completed" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+            <span>Completed Tasks</span>
+          </a>
+          <a href="#notifications" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+            <span>Notifications</span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span>Profile</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-light-outline-variant flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-md">KR</div>
+        <div class="flex flex-col">
+          <span class="font-label text-label-md text-light-on-surface">Karthik Rao</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Volunteer • 2-Wheeler</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Volunteer Dispatch Workspace -->
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <div>
+          <h1 class="font-display text-headline-lg text-light-on-surface">Volunteer Dispatch</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Confirm pickup milestones manually at each handover. No background GPS tracking is active.</p>
+        </div>
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm self-start">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+          <span>Available for Pickups</span>
+        </span>
+      </header>
+
+      <!-- 5 Volunteer KPI Cards -->
+      <section aria-label="Volunteer Summary Metrics" class="grid grid-cols-2 md:grid-cols-5 gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Assigned Pickups</span>
+          <span class="font-display text-headline-lg text-light-on-surface tabular-nums">1</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Pending Tasks</span>
+          <span class="font-display text-headline-lg text-warning tabular-nums">2</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Active Deliveries</span>
+          <span class="font-display text-headline-lg text-light-primary tabular-nums">1</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Completed Deliveries</span>
+          <span class="font-display text-headline-lg text-success tabular-nums">14</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Est. Meals Delivered</span>
+          <span class="font-display text-headline-lg text-light-on-surface tabular-nums">~520</span>
+        </article>
+      </section>
+
+      <!-- Active Delivery Mission & 7-Step Lifecycle Timeline -->
+      <section aria-label="Active Delivery Timeline" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+          <div>
+            <span class="font-mono text-mono-sm text-light-secondary">ASSIGNMENT ASG-904 • DON-2051</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Vegetable Pulao &amp; Raita (18 kg • ~45 meals)</h2>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+              Report Issue
+            </button>
+            <button type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              Confirm Collection
+            </button>
+          </div>
+        </div>
+
+        <!-- 7-Step Delivery Lifecycle Timeline -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-gutter-sm">
+          <div class="p-gutter-sm rounded bg-success-container text-on-success-container flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">1. Received</span>
+            <span class="font-mono text-mono-sm">19:40</span>
+          </div>
+          <div class="p-gutter-sm rounded bg-success-container text-on-success-container flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">2. Accepted</span>
+            <span class="font-mono text-mono-sm">19:44</span>
+          </div>
+          <div class="p-gutter-sm rounded bg-light-primary text-light-on-primary flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">3. To Donor</span>
+            <span class="font-mono text-mono-sm">In Progress</span>
+          </div>
+          <div class="p-gutter-sm rounded bg-light-surface-container text-light-on-surface-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">4. Collected</span>
+            <span class="font-mono text-mono-sm">Pending</span>
+          </div>
+          <div class="p-gutter-sm rounded bg-light-surface-container text-light-on-surface-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">5. To NGO</span>
+            <span class="font-mono text-mono-sm">Pending</span>
+          </div>
+          <div class="p-gutter-sm rounded bg-light-surface-container text-light-on-surface-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">6. Delivered</span>
+            <span class="font-mono text-mono-sm">Pending</span>
+          </div>
+          <div class="p-gutter-sm rounded bg-light-surface-container text-light-on-surface-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm">7. Confirmed</span>
+            <span class="font-mono text-mono-sm">NGO Sign-off</span>
+          </div>
+        </div>
+
+        <!-- Pickup & Dropoff Details -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md pt-gutter-xs">
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Pickup From (Donor)</span>
+            <span class="font-title text-title-md text-light-on-surface">Udupi Sagar Kitchen</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">14th Cross, BEML Layout, RR Nagar, Bengaluru 560098</span>
+            <span class="font-mono text-mono-sm text-light-primary">Scheduled: 20:30</span>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Deliver To (Verified NGO)</span>
+            <span class="font-title text-title-md text-light-on-surface">Bengaluru Care Trust</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">3rd Main, Ideal Homes Township, RR Nagar (2.4 km)</span>
+            <span class="font-mono text-mono-sm text-warning">Deadline: 21:30</span>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Handling Instructions</span>
+            <span class="font-body text-body-sm text-light-on-surface">2 sealed stainless steel containers. Keep upright; return empty vessels on next cycle or swap at kitchen.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Available Pickup Assignments -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">Available Pickup Assignments</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface">Chapati &amp; Paneer Curry (24 kg)</span>
+                <span class="font-mono text-mono-sm text-light-secondary">3.1 km route</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">RNSIT Boys Hostel Mess → Akshaya Shelter Trust</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Pickup window: Today, 20:45 – 21:15</p>
+            </div>
+            <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant font-label text-label-md text-light-on-surface">Decline</button>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">Accept Assignment</button>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface">Whole-Wheat Bread &amp; Buns (14 kg)</span>
+                <span class="font-mono text-mono-sm text-light-secondary">4.0 km route</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Kengeri Bakehouse → Bengaluru Care Trust</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Pickup window: Tomorrow, 07:30 – 08:30</p>
+            </div>
+            <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant font-label text-label-md text-light-on-surface">Decline</button>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">Accept Assignment</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>

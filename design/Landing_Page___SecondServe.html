@@ -1,0 +1,472 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecondServe — Good Food Deserves a Second Chance</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9f6cc5d7e247b926===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'success': '#155E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#012D1D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4332',
+        'light-on-primary-container': '#C1ECD4',
+        'light-secondary': '#3F665C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BEE8DC',
+        'light-on-secondary-container': '#0D372F',
+        'light-tertiary': '#401B1B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5A302F',
+        'light-on-tertiary-container': '#FFDAD8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DDE4DE',
+        'light-on-surface-variant': '#414844',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C8C2',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#C1ECD4',
+        'dark-secondary': '#A6CFC3',
+        'dark-on-secondary': '#0D372F',
+        'dark-secondary-container': '#274E45',
+        'dark-on-secondary-container': '#BEE8DC',
+        'dark-tertiary': '#F5B7B4',
+        'dark-on-tertiary': '#4C2524',
+        'dark-tertiary-container': '#5A302F',
+        'dark-on-tertiary-container': '#FFDAD8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#3F6653',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;family=PT+Mono:wght@400&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @media (prefers-reduced-motion: no-preference) {
+      .fade-enter { animation: fadeEnter 220ms cubic-bezier(0.2, 0, 0, 1) both; }
+      @keyframes fadeEnter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Public Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">volunteer_activism</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">SecondServe</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bengaluru Food Rescue</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#problem" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About Us</a>
+          <a href="#how-it-works" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">How It Works</a>
+          <a href="#guidelines" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Food Donation Guidelines</a>
+          <a href="#impact" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Impact</a>
+          <a href="#contact" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact Us</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#login" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Login</span>
+          </a>
+          <a href="#register" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Register</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg fade-enter">
+            <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+              <span class="material-symbols-outlined text-light-secondary text-body-md" aria-hidden="true">verified_user</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">RNS Institute of Technology • Community Initiative</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Good Food Deserves a Second Chance.
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Connecting surplus food with communities that need it. A transparent, coordinated approach to reducing food waste and supporting hunger relief.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Donate Food</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Find Food</span>
+              </button>
+
+              <!-- COMPONENT: button-tertiary -->
+              <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-secondary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Join as Volunteer</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNGlLqgd-GJsOd0KTOnOJhFuwo-EoKfnhVc0fdD5TfHf07iAV5NcgCF2rlZrMHVeyQ_trY1hB8MVPnAxHSG7M1Yo8Mzu1NUSejwtmlbK0BnL7su3H6v-gyBWSAU125oJ0W1RwBh1QCuXfnaJads8NhTnU8CorKxinOwfLYqb5I_UMPslQ3MvG0wU6qpgHek7WXj6JcPaQgrHdxc-h99LbWNHoqVFKA0oIAQ976xY2XJzpHjXDq42T4b2ZBmAI" alt="Freshly prepared vegetarian meals packed in clean stainless steel containers for community distribution" class="w-full h-80 md:h-96 object-cover" data-stitch-original-src="8a9e36dbe98e13a6===../../images/hero_community_food.jpg">
+              <div class="px-gutter-lg py-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Packed in sealed food-grade containers with preparation timestamps</span>
+                <span class="font-label text-label-sm text-light-primary whitespace-nowrap" data-design-text-token="label-sm">FSSAI Aligned</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem Introduction -->
+      <section id="problem" class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Why surplus food rarely reaches the people who need it
+            </h2>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Perishable time windows</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Restaurants, hostels, and event kitchens often have safe, unserved meals at the end of service, but lack a fast, verified way to notify nearby shelters before food spoils.
+              </p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Coordination &amp; accountability gaps</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Ad-hoc phone calls lead to duplicate claims, unclear packaging standards, and unconfirmed deliveries. SecondServe centralises verification, matching, and handover logs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step-by-Step Donation Process -->
+      <section id="how-it-works" class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              A structured four-stage rescue lifecycle
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every donation moves through documented status transitions with human food-safety oversight and single-claim locking.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">Step 1</span>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">edit_note</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Donor Lists Surplus</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Kitchens log food category, preparation time, packaging condition, collection deadline, and estimated portions.
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">Step 2</span>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Safety &amp; NGO Matching</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Rule-based eligibility checks flag missing details. Verified NGOs are ranked by distance, urgency, and receiving capacity.
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">Step 3</span>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">local_shipping</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Volunteer Pickup</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Once an NGO accepts, a volunteer accepts the assignment and logs collection and transit milestones step by step.
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">Step 4</span>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">task_alt</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Receipt Confirmed</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                The receiving NGO confirms delivery condition and quantity, closing the audit trail and updating impact records.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Donor & NGO Benefits -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-display text-headline-lg text-light-on-surface">For Food Donors</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Built for restaurants, hotels, supermarkets, college hostels, and event organisers.</p>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">check_circle</span>
+                <span>Submit surplus listings in under two minutes with clear handling notes.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">check_circle</span>
+                <span>Track every status from Listed and Matched through Collected and Delivered.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">check_circle</span>
+                <span>Maintain searchable donation history and documented handover records.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-display text-headline-lg text-light-on-surface">For Verified NGOs &amp; Shelters</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Designed for registered NGOs, orphanages, shelters, and community kitchens.</p>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">check_circle</span>
+                <span>Receive transparent match recommendations based on distance and capacity.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">check_circle</span>
+                <span>Review preparation times, freshness declarations, and deadlines before accepting.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">check_circle</span>
+                <span>Prevent double-claiming with atomic lock-on-accept coordination.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact Statistics (Transparent Demonstration Data) -->
+      <section id="impact" class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">Transparent Impact Reporting</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-2xl">
+                All platform metrics are derived strictly from stored database records, separating verified deliveries from estimated portion counts.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-warning-container text-on-warning-container font-label text-label-sm self-start">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">info</span>
+              <span>Demonstration seed dataset</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Verified Completed Pickups</span>
+              <span class="font-display text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">42</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Confirmed by recipient NGOs</span>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Estimated Meals Provided</span>
+              <span class="font-display text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">~1,860</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Estimated from donor portion logs</span>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Admin-Verified NGOs</span>
+              <span class="font-display text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">9</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Active in Bengaluru South &amp; West</span>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Estimated Food Diverted</span>
+              <span class="font-display text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">~620 kg</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Based on declared batch weights</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Food Donation Guidelines -->
+      <section id="guidelines" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">Food Safety First, Always</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              SecondServe never relies on automated image recognition to declare food safe. Every listing requires explicit preparation timestamps, storage details, and human review aligned with FSSAI surplus food guidelines.
+            </p>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">schedule</span>
+              <h3 class="font-title text-title-md text-light-on-surface">Clear Deadlines</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Expired or missing safe-consumption windows are automatically flagged.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">inventory_2</span>
+              <h3 class="font-title text-title-md text-light-on-surface">Sealed Packaging</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Food must be stored in clean, covered, food-grade containers.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">admin_panel_settings</span>
+              <h3 class="font-title text-title-md text-light-on-surface">Human Oversight</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Administrators review flagged items and verify every NGO account.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer id="contact" class="bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-display text-headline-sm">SecondServe — Food Waste Reduction &amp; Donation Platform</span>
+          <span class="font-body text-body-sm text-light-on-primary-container">Developed by CSE Students, RNS Institute of Technology, Channasandra, Bengaluru.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg font-body text-body-sm text-light-on-primary-container">
+          <a href="#problem" class="hover:text-light-on-primary">About Us</a>
+          <a href="#guidelines" class="hover:text-light-on-primary">Safety Guidelines</a>
+          <a href="#impact" class="hover:text-light-on-primary">Impact</a>
+          <a href="#contact" class="hover:text-light-on-primary">Contact Us</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
